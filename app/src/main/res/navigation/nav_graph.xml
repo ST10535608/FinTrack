@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.makayla.fintrack.ui.dashboard.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/expenseListFragment"
+        android:name="com.makayla.fintrack.ui.expenses.ExpenseListFragment"
+        android:label="Expenses">
+        <action
+            android:id="@+id/action_expenseList_to_addExpense"
+            app:destination="@id/addExpenseFragment" />
+        <action
+            android:id="@+id/action_expenseList_to_editExpense"
+            app:destination="@id/editExpenseFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addExpenseFragment"
+        android:name="com.makayla.fintrack.ui.expenses.AddExpenseFragment"
+        android:label="Add Expense" />
+
+    <fragment
+        android:id="@+id/editExpenseFragment"
+        android:name="com.makayla.fintrack.ui.expenses.EditExpenseFragment"
+        android:label="Edit Expense">
+        <argument
+            android:name="expenseId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/savingsFragment"
+        android:name="com.makayla.fintrack.ui.savings.SavingsFragment"
+        android:label="Savings" />
+
+</navigation>

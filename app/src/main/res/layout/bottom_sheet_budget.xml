@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card_elevated"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <!-- Handle bar -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/bg_dot"
+        android:alpha="0.3"/>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Set Monthly Budget"
+        android:textColor="#EDF2FF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="How much do you plan to spend this month?"
+        android:textColor="#7A8BA8"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Current budget display -->
+    <TextView
+        android:id="@+id/tv_current_budget"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Current: R 5,000.00"
+        android:textColor="#00C97A"
+        android:textSize="13sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Amount input row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="10dp"
+            android:text="R"
+            android:textColor="#00C97A"
+            android:textSize="26sp"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/et_budget_amount"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_input_field"
+            android:hint="Enter amount"
+            android:inputType="numberDecimal"
+            android:paddingHorizontal="16dp"
+            android:textColor="#EDF2FF"
+            android:textColorHint="#3A4A62"
+            android:textSize="18sp"
+            android:importantForAutofill="no"/>
+    </LinearLayout>
+
+    <!-- Quick select buttons -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="QUICK SELECT"
+        android:textColor="#7A8BA8"
+        android:textSize="11sp"
+        android:letterSpacing="0.1"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="28dp">
+
+        <Button
+            android:id="@+id/btn_3000"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_button_outline"
+            android:text="R 3,000"
+            android:textColor="#00C97A"
+            android:textSize="13sp"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btn_5000"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_button_outline"
+            android:text="R 5,000"
+            android:textColor="#00C97A"
+            android:textSize="13sp"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btn_10000"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_button_outline"
+            android:text="R 10,000"
+            android:textColor="#00C97A"
+            android:textSize="13sp"
+            android:stateListAnimator="@null"/>
+
+    </LinearLayout>
+
+    <!-- Save button -->
+    <Button
+        android:id="@+id/btn_save_budget"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bg_button_primary"
+        android:stateListAnimator="@null"
+        android:text="Save Budget"
+        android:textColor="#080E1A"
+        android:textSize="16sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>
